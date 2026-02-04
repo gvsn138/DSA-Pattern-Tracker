@@ -51,7 +51,9 @@ export const QuestionRow: React.FC<QuestionRowProps> = ({
         <DifficultyBadge difficulty={question.difficulty} />
       </div>
       
-      <StatusSelect value={status} onChange={onStatusChange} />
+      <div className="ml-4">
+        <StatusSelect value={status} onChange={onStatusChange} />
+      </div>
     </div>
   );
 };
