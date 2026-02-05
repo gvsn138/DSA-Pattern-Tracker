@@ -237,6 +237,128 @@ export const dsaData: Pattern[] = [
       { id: 'sliding-window-median', title: 'Sliding Window Median', difficulty: 'hard', url: 'https://leetcode.com/problems/sliding-window-median/' },
     ]
   },
+  {
+    id: 'graph-traversal-bfs',
+    name: 'Graph Traversal: Breadth First Search (BFS)',
+    questions: [
+      { id: 'find-path-in-graph', title: 'Find if Path Exists in Graph', difficulty: 'easy', url: 'https://leetcode.com/problems/find-if-path-exists-in-graph/' },
+      { id: 'number-of-provinces', title: 'Number of Provinces', difficulty: 'medium', url: 'https://leetcode.com/problems/number-of-provinces/' },
+      { id: 'min-vertices-reach-all-nodes', title: 'Minimum Number of Vertices to Reach All Nodes', difficulty: 'medium', url: 'https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/' },
+    ]
+  },
+  {
+    id: 'island-matrix-traversal',
+    name: 'Island (Matrix traversal)',
+    questions: [
+      { id: 'number-of-islands', title: 'Number of Islands', difficulty: 'easy', url: 'https://leetcode.com/problems/number-of-islands/' },
+      { id: 'biggest-island', title: 'Biggest Island', difficulty: 'easy', url: '' },
+      { id: 'flood-fill', title: 'Flood Fill', difficulty: 'easy', url: 'https://leetcode.com/problems/flood-fill/' },
+      { id: 'number-closed-islands', title: 'Number of Closed Islands', difficulty: 'easy', url: 'https://leetcode.com/problems/number-of-closed-islands/' },
+      { id: 'island-challenge-1', title: 'Problem Challenge 1', difficulty: 'easy', url: '' },
+      { id: 'island-challenge-2', title: 'Problem Challenge 2', difficulty: 'medium', url: '' },
+      { id: 'island-challenge-3', title: 'Problem Challenge 3', difficulty: 'medium', url: '' },
+    ]
+  },
+  {
+    id: 'subsets-pattern',
+    name: 'Subsets',
+    questions: [
+      { id: 'subsets', title: 'Subsets', difficulty: 'easy', url: 'https://www.educative.io/courses/grokking-the-coding-interview/gx2OqlvEnWG' },
+      { id: 'subsets-duplicates', title: 'Subsets With Duplicates', difficulty: 'easy', url: 'https://www.educative.io/courses/grokking-the-coding-interview/7npk3V3JQNr' },
+      { id: 'permutations', title: 'Permutations', difficulty: 'medium', url: 'https://www.educative.io/courses/grokking-the-coding-interview/B8R83jyN3KY' },
+      { id: 'string-permutations-case', title: 'String Permutations by changing case', difficulty: 'medium', url: '' },
+      { id: 'balanced-parentheses-subset', title: 'Balanced Parentheses', difficulty: 'hard', url: '' },
+      { id: 'unique-abbreviations', title: 'Unique Generalized Abbreviations', difficulty: 'hard', url: 'https://leetcode.com/problems/generalized-abbreviation/' },
+    ]
+  },
+  {
+    id: 'bitwise-xor',
+    name: 'Bitwise XOR',
+    questions: [
+      { id: 'single-number', title: 'Single Number', difficulty: 'easy', url: '' },
+      { id: 'two-single-numbers', title: 'Two Single Numbers', difficulty: 'medium', url: '' },
+      { id: 'complement-base-10', title: 'Complement of Base 10 Number', difficulty: 'medium', url: '' },
+      { id: 'flip-invert-image', title: 'Problem Challenge 1: Flip and Invert an Image', difficulty: 'hard', url: '' },
+    ]
+  },
+  {
+    id: 'greedy-algorithms',
+    name: 'Greedy Algorithms',
+    questions: [
+      { id: 'valid-palindrome-ii', title: 'Valid Palindrome II', difficulty: 'easy', url: 'https://leetcode.com/problems/valid-palindrome-ii/' },
+      { id: 'max-pair-chain', title: 'Maximum Length of Pair Chain', difficulty: 'medium', url: 'https://leetcode.com/problems/maximum-length-of-pair-chain/' },
+      { id: 'min-add-parentheses', title: 'Minimum Add to Make Parentheses Valid', difficulty: 'medium', url: 'https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/' },
+      { id: 'remove-duplicate-letters', title: 'Remove Duplicate Letters', difficulty: 'medium', url: 'https://leetcode.com/problems/remove-duplicate-letters/' },
+      { id: 'largest-palindromic-number', title: 'Largest Palindromic Number', difficulty: 'medium', url: 'https://leetcode.com/problems/largest-palindromic-number/' },
+      { id: 'removing-min-max-array', title: 'Removing Minimum and Maximum From Array', difficulty: 'medium', url: 'https://leetcode.com/problems/removing-minimum-and-maximum-from-array/' },
+    ]
+  },
+  {
+    id: 'zero-one-knapsack',
+    name: '0/1 Knapsack (Dynamic Programming)',
+    questions: [
+      { id: 'zero-one-knapsack', title: '0/1 Knapsack', difficulty: 'medium', url: 'https://www.geeksforgeeks.org/0-1-knapsack-problem-dp-10/' },
+      { id: 'equal-subset-partition', title: 'Equal Subset Sum Partition', difficulty: 'medium', url: 'https://leetcode.com/problems/partition-equal-subset-sum/' },
+      { id: 'subset-sum', title: 'Subset Sum', difficulty: 'medium', url: 'https://www.geeksforgeeks.org/subset-sum-problem-dp-25/' },
+      { id: 'min-subset-diff', title: 'Minimum Subset Sum Difference', difficulty: 'hard', url: 'https://www.geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/' },
+      { id: 'count-subset-sum', title: 'Problem Challenge 1: Count of Subset Sum', difficulty: 'hard', url: '' },
+      { id: 'target-sum', title: 'Problem Challenge 2: Target Sum', difficulty: 'hard', url: '' },
+    ]
+  },
+  {
+    id: 'backtracking',
+    name: 'Backtracking',
+    questions: [
+      { id: 'combination-sum', title: 'Combination Sum', difficulty: 'medium', url: 'https://leetcode.com/problems/combination-sum/' },
+      { id: 'word-search', title: 'Word Search', difficulty: 'medium', url: 'https://leetcode.com/problems/word-search/' },
+      { id: 'sudoku-solver', title: 'Sudoku Solver', difficulty: 'hard', url: 'https://leetcode.com/problems/sudoku-solver/' },
+      { id: 'factor-combinations', title: 'Factor Combinations', difficulty: 'medium', url: 'https://leetcode.com/problems/factor-combinations/' },
+      { id: 'split-max-unique-substrings', title: 'Split a String Into the Max Number of Unique Substrings', difficulty: 'medium', url: 'https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/' },
+    ]
+  },
+  {
+    id: 'trie',
+    name: 'Trie',
+    questions: [
+      { id: 'implement-trie', title: 'Implement Trie (Prefix Tree)', difficulty: 'medium', url: 'https://leetcode.com/problems/implement-trie-prefix-tree/' },
+      { id: 'index-pairs-string', title: 'Index Pairs of a String', difficulty: 'easy', url: 'https://leetcode.com/problems/index-pairs-of-a-string/' },
+      { id: 'add-search-words', title: 'Design Add and Search Words Data Structure', difficulty: 'medium', url: 'https://leetcode.com/problems/design-add-and-search-words-data-structure/' },
+      { id: 'extra-characters-string', title: 'Extra Characters in a String', difficulty: 'medium', url: 'https://leetcode.com/problems/extra-characters-in-a-string/' },
+      { id: 'search-suggestions', title: 'Search Suggestions System', difficulty: 'medium', url: 'https://leetcode.com/problems/search-suggestions-system/' },
+    ]
+  },
+  {
+    id: 'topological-sort',
+    name: 'Topological Sort (Graph)',
+    questions: [
+      { id: 'topological-sort', title: 'Topological Sort', difficulty: 'medium', url: 'https://www.youtube.com/watch?v=cIBFEhD77b4' },
+      { id: 'tasks-scheduling', title: 'Tasks Scheduling', difficulty: 'medium', url: 'https://leetcode.com/problems/course-schedule/' },
+      { id: 'tasks-scheduling-order', title: 'Tasks Scheduling Order', difficulty: 'medium', url: 'https://leetcode.com/problems/course-schedule/' },
+      { id: 'all-tasks-orders', title: 'All Tasks Scheduling Orders', difficulty: 'hard', url: 'https://leetcode.com/problems/course-schedule-ii/' },
+      { id: 'alien-dictionary', title: 'Alien Dictionary', difficulty: 'hard', url: 'https://leetcode.com/problems/alien-dictionary/' },
+      { id: 'reconstruct-sequence', title: 'Problem Challenge 1: Reconstructing a Sequence', difficulty: 'hard', url: 'https://leetcode.com/problems/sequence-reconstruction/' },
+      { id: 'min-height-trees', title: 'Problem Challenge 2: Minimum Height Trees', difficulty: 'hard', url: 'https://leetcode.com/problems/minimum-height-trees/' },
+    ]
+  },
+  {
+    id: 'union-find',
+    name: 'Union Find',
+    questions: [
+      { id: 'redundant-connection', title: 'Redundant Connection', difficulty: 'medium', url: 'https://leetcode.com/problems/redundant-connection/' },
+      { id: 'number-provinces-union', title: 'Number of Provinces', difficulty: 'medium', url: 'https://leetcode.com/problems/number-of-provinces/' },
+      { id: 'graph-bipartite', title: 'Is Graph Bipartite?', difficulty: 'medium', url: 'https://leetcode.com/problems/is-graph-bipartite/' },
+      { id: 'path-min-effort', title: 'Path With Minimum Effort', difficulty: 'medium', url: 'https://leetcode.com/problems/path-with-minimum-effort/' },
+    ]
+  },
+  {
+    id: 'ordered-set',
+    name: 'Ordered Set',
+    questions: [
+      { id: 'merge-similar-items', title: 'Merge Similar Items', difficulty: 'easy', url: 'https://leetcode.com/problems/merge-similar-items/' },
+      { id: 'pattern-132', title: '132 Pattern', difficulty: 'medium', url: 'https://leetcode.com/problems/132-pattern/' },
+      { id: 'my-calendar-i', title: 'My Calendar I', difficulty: 'medium', url: 'https://leetcode.com/problems/my-calendar-i/' },
+    ]
+  },
 ];
 
 // Helper to get total questions count
